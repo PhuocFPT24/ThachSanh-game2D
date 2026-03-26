@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ladder
+  - OneWay
+  - Point
+  - Rope
+  - Turn
+  - Ledge
+  - Shake
+  - Dialogue
+  - Hit
+  - Left
+  - Right
+  - Hand
+  - TurnOn
+  - Golem
+  - Ground
+  - Head
+  - Event
+  - GameManager
+  - Enemy
+  - Block
+  - Snake
+  - CheckVolume
+  - Audio
+  - AudioManager
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Ground
+  - Ledge
+  - Point
+  - Wall
+  - Enemy
+  - Turn
+  - Boss
+  - Other
+  - TurnOn
+  - Bubble
+  - Bug
+  - StoneRoll
+  - Crab
+  - PopUpText
+  - Block
+  - Dart
+  - Lightning
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: CameraSortingLayer
+    uniqueID: 990429851
+    locked: 0
+  - name: Player
+    uniqueID: 2098813599
+    locked: 0
+  - name: Top
+    uniqueID: 1177986047
+    locked: 0

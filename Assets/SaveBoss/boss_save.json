@@ -1,0 +1,24 @@
+{
+    "bosses": [
+        {
+            "bossName": "GhostTree",
+            "isDefeated": true
+        },
+        {
+            "bossName": "Toad",
+            "isDefeated": true
+        },
+        {
+            "bossName": "ChanTinh",
+            "isDefeated": true
+        },
+        {
+            "bossName": "DaiBang",
+            "isDefeated": true
+        },
+        {
+            "bossName": "LiThong",
+            "isDefeated": true
+        }
+    ]
+}
